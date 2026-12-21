@@ -1,0 +1,61 @@
+﻿fault_window,method,bus_id,v_steady_min_pu,v_trans_mean_pu,v_trans_worst_pu
+W1_Morning_04-10,"Energy-Only (M2, 未计构网)",14,0.9998,0.9998,0.9998
+W1_Morning_04-10,"Energy-Only (M2, 未计构网)",15,1.0,0.8337,0.45
+W1_Morning_04-10,"Energy-Only (M2, 未计构网)",16,0.9996,0.7761,0.45
+W1_Morning_04-10,"Energy-Only (M2, 未计构网)",17,0.9991,0.9977,0.9965
+W1_Morning_04-10,"Energy-Only (M2, 未计构网)",18,0.9989,0.8574,0.7885
+W1_Morning_04-10,Steady-PQ GFM,14,0.9998,0.9998,0.9998
+W1_Morning_04-10,Steady-PQ GFM,15,1.0,0.9178,0.8454
+W1_Morning_04-10,Steady-PQ GFM,16,0.9996,0.7941,0.45
+W1_Morning_04-10,Steady-PQ GFM,17,0.9991,0.9979,0.9965
+W1_Morning_04-10,Steady-PQ GFM,18,0.9989,0.863,0.7893
+W1_Morning_04-10,Uniform + GFM,14,0.9998,0.9998,0.9998
+W1_Morning_04-10,Uniform + GFM,15,1.0,0.884,0.7831
+W1_Morning_04-10,Uniform + GFM,16,0.9996,0.8596,0.7843
+W1_Morning_04-10,Uniform + GFM,17,0.9991,0.9977,0.9973
+W1_Morning_04-10,Uniform + GFM,18,0.9989,0.8452,0.781
+W1_Morning_04-10,Copula + GFM,14,0.9998,0.9998,0.9998
+W1_Morning_04-10,Copula + GFM,15,1.0,0.884,0.7831
+W1_Morning_04-10,Copula + GFM,16,0.9996,0.8596,0.7843
+W1_Morning_04-10,Copula + GFM,17,0.9991,0.9977,0.9973
+W1_Morning_04-10,Copula + GFM,18,0.9989,0.8452,0.781
+W1_Morning_04-10,PDSR + GFM,14,0.9998,0.9998,0.9998
+W1_Morning_04-10,PDSR + GFM,15,1.0,0.9018,0.7849
+W1_Morning_04-10,PDSR + GFM,16,0.9996,0.8801,0.7843
+W1_Morning_04-10,PDSR + GFM,17,0.9991,0.9979,0.9973
+W1_Morning_04-10,PDSR + GFM,18,0.9989,0.8561,0.781
+W1_Morning_04-10,"Proposed (M3, 电水协同)",14,0.9998,0.9998,0.9998
+W1_Morning_04-10,"Proposed (M3, 电水协同)",15,1.0,0.9018,0.7849
+W1_Morning_04-10,"Proposed (M3, 电水协同)",16,0.9996,0.8852,0.7843
+W1_Morning_04-10,"Proposed (M3, 电水协同)",17,0.9991,0.9979,0.9973
+W1_Morning_04-10,"Proposed (M3, 电水协同)",18,0.9989,0.8615,0.781
+W3_Long_05-15,"Energy-Only (M2, 未计构网)",14,0.9998,0.9998,0.9998
+W3_Long_05-15,"Energy-Only (M2, 未计构网)",15,1.0,0.6617,0.45
+W3_Long_05-15,"Energy-Only (M2, 未计构网)",16,0.9996,0.5994,0.45
+W3_Long_05-15,"Energy-Only (M2, 未计构网)",17,0.999,0.9961,0.9935
+W3_Long_05-15,"Energy-Only (M2, 未计构网)",18,0.9989,0.6738,0.45
+W3_Long_05-15,Steady-PQ GFM,14,0.9998,0.9998,0.9998
+W3_Long_05-15,Steady-PQ GFM,15,1.0,0.675,0.45
+W3_Long_05-15,Steady-PQ GFM,16,0.9996,0.6085,0.45
+W3_Long_05-15,Steady-PQ GFM,17,0.999,0.9954,0.9935
+W3_Long_05-15,Steady-PQ GFM,18,0.9989,0.6208,0.45
+W3_Long_05-15,Uniform + GFM,14,0.9998,0.9998,0.9998
+W3_Long_05-15,Uniform + GFM,15,1.0,0.845,0.7831
+W3_Long_05-15,Uniform + GFM,16,0.9996,0.8209,0.7808
+W3_Long_05-15,Uniform + GFM,17,0.9991,0.9975,0.9973
+W3_Long_05-15,Uniform + GFM,18,0.9989,0.8138,0.7787
+W3_Long_05-15,Copula + GFM,14,0.9998,0.9998,0.9998
+W3_Long_05-15,Copula + GFM,15,1.0,0.8473,0.7831
+W3_Long_05-15,Copula + GFM,16,0.9996,0.8259,0.7808
+W3_Long_05-15,Copula + GFM,17,0.9991,0.9975,0.9973
+W3_Long_05-15,Copula + GFM,18,0.9989,0.8138,0.7787
+W3_Long_05-15,PDSR + GFM,14,0.9998,0.9998,0.9998
+W3_Long_05-15,PDSR + GFM,15,1.0,0.8503,0.7849
+W3_Long_05-15,PDSR + GFM,16,0.9996,0.8362,0.7843
+W3_Long_05-15,PDSR + GFM,17,0.9991,0.9977,0.9973
+W3_Long_05-15,PDSR + GFM,18,0.9989,0.8286,0.7787
+W3_Long_05-15,"Proposed (M3, 电水协同)",14,0.9998,0.9998,0.9998
+W3_Long_05-15,"Proposed (M3, 电水协同)",15,1.0,0.8535,0.7849
+W3_Long_05-15,"Proposed (M3, 电水协同)",16,0.9996,0.8362,0.7843
+W3_Long_05-15,"Proposed (M3, 电水协同)",17,0.9991,0.9976,0.9973
+W3_Long_05-15,"Proposed (M3, 电水协同)",18,0.9989,0.8219,0.7787
